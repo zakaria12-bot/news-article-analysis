@@ -24,7 +24,8 @@ def identify_most_common_word(text):
     words = _words(text)
     if not words:
         return None
-    return Counter(words).most_common(1)[0][0]
+    else:
+        return Counter(words).most_common(1)[0][0]
 
 
 def calculate_average_word_length(text):
@@ -32,12 +33,13 @@ def calculate_average_word_length(text):
     words = _words(text)
     if not words:
         return 0.0
-    total_letters = 0
-    i = 0
-    while i < len(words):
-        total_letters += len(words[i].replace("'", "").replace("’", ""))
-        i += 1
-    return total_letters / len(words)
+    else:
+        total_letters = 0
+        i = 0
+        while i < len(words):
+            total_letters += len(words[i].replace("'", "").replace("’", ""))
+            i += 1
+        return total_letters / len(words)
 
 
 def count_paragraphs(text):
